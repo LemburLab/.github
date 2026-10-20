@@ -1,108 +1,38 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/lemburlab/.github/main/assets/logo.png" width="120" alt="LemburLab Logo">
-
 # LemburLab
 
-### 🌙 ngulik-first studio — buat tools pas orang lain tidur
+### Solo-led product & creative technology studio
 
-*Skunkworks-nya para tukang ngulik.*
+*Ngulik dulu. Bikin sampai bisa dicoba.*
 
-[![Website](https://img.shields.io/badge/🌐_lemburlab.id-0A0A0A?style=for-the-badge)](https://lemburlab.id)
-[![Instagram](https://img.shields.io/badge/📷_@lemburlab-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lemburlab)
-[![Discord](https://img.shields.io/badge/💬_Ronda_Malam-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
+[**Lihat repositori publik →**](https://github.com/LemburLab?tab=repositories)
 
 </div>
 
 ---
 
-## 🧪 Siapa Kami?
+## Tentang LemburLab
 
-**LemburLab** adalah laboratorium digital di bawah **PT Ngulik Sampai Subuh**—tempat ide-ide lahir pas orang lain udah tidur. Kami adalah dev, designer, dan builder yang thrives di antara deadline, debug logs, dan mie instan tengah malam.
+LemburLab dipimpin Ade. Kami membantu founders dan solo builders mengubah ide menjadi produk, cerita, sistem, dan eksperimen yang bisa diuji.
 
-Di sini, kami:
-- Build tools yang kami sendiri butuhin
-- Ship prototype yang kadang jadi produk beneran
-- Ngulik teknologi sambil tetep waras (atau mencoba)
+Semangat solo-dev-nya masih ada: hands-on, scope dijaga tetap masuk akal, lalu build sampai ada yang bisa dicoba. Specialist partners bergabung saat pekerjaan membutuhkan keahlian tambahan. AI-assisted workflows dipakai seperlunya; keputusan dan tanggung jawab proyek tetap dipegang Ade.
 
-> **"Precision is empathy. Bloat is apathy."**  
-> — philosophy kami dalam nge-build
+## Area kerja
 
-## 🛠 Apa yang Kami Bikin
+- **Studio** — consulting, product discovery, software builds, creative direction, dan produksi konten, termasuk AI UGC.
+- **Products** — produk digital yang dibangun dan dimiliki LemburLab, termasuk Lumina.
+- **Systems** — workflow dan automation untuk bikin operasi lebih mudah dijalankan.
+- **Experiments** — prototypes, labs, dan R&D. Sebagian tetap eksperimen; sebagian bisa berkembang jadi produk atau layanan.
 
-<table>
-<tr>
-<td width="50%">
+## Eksperimen publik
 
-### 💻 Dev Tools
-Automation scripts, CLI utilities, workflow enhancers buat dev sehari-hari yang suka lembur.
+### [Ekphrasis](https://github.com/LemburLab/ekphrasis)
 
-</td>
-<td width="50%">
+Salah satu eksperimen kreatif LemburLab: prompt studio niche untuk NovelAI dalam bentuk Tampermonkey userscript. Kelola template, placeholder, komposisi, dan antrean batch prompt langsung dari halaman NovelAI.
 
-### 🎨 Design Experiments  
-UI components, design systems, dan eksperimen visual yang mungkin terlalu absurd buat production.
+[Lihat semua repositori publik →](https://github.com/LemburLab?tab=repositories)
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+> Precision is empathy.
 
-### 🤖 Bots & Integrations
-Discord bots, Slack helpers, Notion automations—basically apapun yang bisa bikin hidup lebih gampang.
-
-</td>
-<td width="50%">
-
-### 🧩 Side Projects
-Random micro-apps yang dimulai jam 2 pagi dan somehow berhasil launch.
-
-</td>
-</tr>
-</table>
-
-## 🌟 Featured Projects
-
-<!-- Update ini dengan repo actual lo nanti -->
-- **[lemburlab-cli](#)** — command-line companion buat tracking jam lembur
-- **[debug-buddy](#)** — AI-powered debugging assistant (masih beta)
-- **[notion-templates](#)** — curated Notion setups buat remote teams
-
-*More coming soon... ketika caffeine levels mencukupi.*
-
-## 🤝 Cara Kontribusi
-
-Kami welcome kontribusi dari siapa aja! Baik lo:
-- 🐛 Nemu bug dan mau bikin issue
-- ✨ Punya ide feature baru
-- 📝 Mau improve dokumentasi
-- 🎨 Bikin design/ilustrasi
-
-**Check:**
-1. `CONTRIBUTING.md` di repo yang lo minati
-2. Look for issues tagged `good-first-issue` atau `help-wanted`
-3. Join Discord kami buat diskusi lebih lanjut
-
-## 📬 Kontak
-
-- **Email:** hello@lemburlab.id *(coming soon)*
-- **Discord:** [LemburLab // Ronda Malam](#)
-- **Instagram:** [@lemburlab](https://instagram.com/lemburlab)
-
----
-
-<div align="center">
-
-### 😵‍💫☕ Fun Facts
-```
-Coffee Consumed:     ████████████████████ 100%
-Bugs Fixed:          ██████████░░░░░░░░░░  52%
-Sleep Schedule:      ███░░░░░░░░░░░░░░░░░  15%
-```
-
-**💻🍜 Terminal kami lebih aktif dari WhatsApp keluarga.**
-
-*Dibangun dengan kopi, bug, dan harapan tipis.*  
-*© 2025 PT Ngulik Sampai Subuh*
-
-</div>
+*Ngulik boleh sampai malam. Burnout tetap bug.*
